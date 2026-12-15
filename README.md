@@ -31,8 +31,15 @@
 
 ### 🎵 `Ax.py` 
 
-[Listen to audio](.pyscripts/xp_1.ogg)
-[Listen to audio](.pyscripts/xp_1_x.ogg)
+<p><strong>Original Audio</strong></p>
+<audio controls>
+  <source src=".pyscripts/xp_1.ogg" type="audio/ogg">
+</audio>
+
+<p><strong>1.6x Speed</strong></p>
+<audio controls>
+  <source src=".pyscripts/xp_1_x.ogg" type="audio/ogg">
+</audio>
 
    ```Change speed of audio files in the same folder as the script while retaining pitch.```
 
