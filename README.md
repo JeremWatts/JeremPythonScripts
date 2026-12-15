@@ -29,6 +29,22 @@
      
 ---
 
+### 🎵 `Ax.py` 
+
+[Listen to audio](.pyscripts/xp_1.ogg)
+[Listen to audio](.pyscripts/xp_1_x.ogg)
+
+   ```Change speed of audio files in the same folder as the script while retaining pitch.```
+
+**How to Use:**  
+   1. Place `Ax.py` in the folder containing your images.  
+   2. Edit line 8 to choose your new speed.
+   3. Run the script:  
+      - On Windows: Open the folder, type `cmd` in the address bar, press Enter.  
+      - Type `Ax.py` and press Enter.
+     
+---
+
 ### 🎨 `groupcrop.py` 
 **Purpose:** 
 
