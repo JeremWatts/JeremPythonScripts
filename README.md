@@ -31,9 +31,8 @@
 
 ### 🎵 `Ax.py` 
 
-### Audio Previews
-
-[<icon name="headphones" /> Listen to Original and 1.6x Audio](https://jeremwatts.github.io/JeremPythonScripts/)
+[<icon name="download" /> Download original (.ogg](.pyscripts/xp_1.ogg)
+[<icon name="download" /> Download accelerated (.ogg)](.pyscripts/xp_1_x.ogg)
 
    ```Change speed of audio files in the same folder as the script while retaining pitch.```
 
