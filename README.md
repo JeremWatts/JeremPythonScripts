@@ -31,15 +31,9 @@
 
 ### 🎵 `Ax.py` 
 
-<p><strong>Original Audio</strong></p>
-<audio controls>
-  <source src=".pyscripts/xp_1.ogg" type="audio/ogg">
-</audio>
+### Audio Previews
 
-<p><strong>1.6x Speed</strong></p>
-<audio controls>
-  <source src=".pyscripts/xp_1_x.ogg" type="audio/ogg">
-</audio>
+[<icon name="headphones" /> Listen to Original and 1.6x Audio](https://jeremwatts.github.io/JeremPythonScripts/)
 
    ```Change speed of audio files in the same folder as the script while retaining pitch.```
 
